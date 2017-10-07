@@ -12,8 +12,9 @@
         * https://www.npmjs.com/package/markdown-it-smartarrows
         * https://www.npmjs.com/package/markdown-it-abbr
 
+
 Topic | Pandoc Feature | importance | markdown-it support
------ |----- | ------ | ------ | ------ |
+----- | -------------- | ---------- | -------------------
 Headers | [blank_before_header][] | low | yes
 Headers | [header_attributes][]  | low  | [plugin?](https://www.npmjs.com/package/markdown-it-attrs)
 Headers | [auto_identifiers][]  | low  | [plugin?](https://www.npmjs.com/package/markdown-it-named-headers)

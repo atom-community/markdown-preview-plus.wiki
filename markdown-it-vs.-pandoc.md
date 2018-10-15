@@ -51,6 +51,8 @@ Citations | [citations] | medium | ???
 Divs      | [fenced_divs] | high | [plugin](https://github.com/markdown-it/markdown-it-container/issues/23#issuecomment-389160929)
 Spans     | [bracketed_spans] | high | [???](https://github.com/pnewell/markdown-it-span/issues/2)
 
+For a list of plugins that are officially recommended by `markdown-it`, see [markdown-it#syntax-extensions](https://github.com/markdown-it/markdown-it#syntax-extensions).
+
 ^1: markdown-it does not support complex fenced code attributes like  `{#mycode .haskell .numberLines startFrom="100"}`, only simple `haskell`
 
 ^2: There needs to be a new line between html and markdown content, for more information see text below http://spec.commonmark.org/0.21/#example-139

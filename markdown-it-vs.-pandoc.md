@@ -35,7 +35,7 @@ Tables | [multiline_tables] | medium | ???
 Tables | [grid_tables] | medium | ???
 Tables | [pipe_tables] | high | built in
 Metadata | [pandoc_title_block] | low | ???
-Metadata | [yaml_metadata_block] | low | ???
+Metadata | [yaml_metadata_block] | low | Plugins: [js-yaml-front-matter](https://github.com/dworthen/js-yaml-front-matter/)
 Escapes | [all_symbols_escapable] | medium | built in
 Emphasis | [intraword_underscores] | high | built in
 Emphasis | [strikeout] | high | built in
@@ -48,6 +48,8 @@ Links | [shortcut_reference_links] | medium | built in
 Footnotes | [footnotes] | high | [plugin][npm_footnote]
 Footnotes | [inline_notes] | high | [plugin][npm_footnote]
 Citations | [citations] | medium | ???
+Divs      | [fenced_divs] | high | [plugin](https://github.com/markdown-it/markdown-it-container/issues/23#issuecomment-389160929)
+Spans     | [bracketed_spans] | high | [???](https://github.com/pnewell/markdown-it-span/issues/2)
 
 ^1: markdown-it does not support complex fenced code attributes like  `{#mycode .haskell .numberLines startFrom="100"}`, only simple `haskell`
 
@@ -67,6 +69,8 @@ Citations | [citations] | medium | ???
 [fenced_code_blocks]: http://pandoc.org/README.html#extension-fenced_code_blocks
 [backtick_code_blocks]: http://pandoc.org/README.html#extension-backtick_code_blocks
 [fenced_code_attributes]: http://pandoc.org/README.html#extension-fenced_code_attributes
+[fenced_divs]: http://pandoc.org/MANUAL.html#extension-fenced_divs
+[bracketed_spans]: http://pandoc.org/MANUAL.html#extension-bracketed_spans
 [inline_code_attributes]: http://pandoc.org/README.html#extension-inline_code_attributes
 [line_blocks]: http://pandoc.org/README.html#extension-line_blocks
 [fancy_lists]: http://pandoc.org/README.html#extension-fancy_lists

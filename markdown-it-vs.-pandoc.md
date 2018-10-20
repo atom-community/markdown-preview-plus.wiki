@@ -19,6 +19,7 @@ Headers | [blank_before_header][] | low | yes
 Headers | [header_attributes][]  | low  | [plugin?](https://www.npmjs.com/package/markdown-it-attrs)
 Headers | [auto_identifiers][]  | low  | [plugin?](https://www.npmjs.com/package/markdown-it-named-headers)
 Headers | [implicit_header_references] | low | ???
+Images  | [implicit_figures] | | [plugin](https://github.com/arve0/markdown-it-implicit-figures)
 Blockquote | [blank_before_blockquote] | low | no support
 Code | [fenced_code_blocks] | high | built in
 Code | [backtick_code_blocks] | high | built in
@@ -67,6 +68,7 @@ For a list of plugins that are officially recommended by `markdown-it`, see [mar
 [header_attributes]: http://pandoc.org/README.html#extension-header_attributes
 [auto_identifiers]: http://pandoc.org/README.html#extension-auto_identifiers
 [implicit_header_references]: http://pandoc.org/README.html#extension-implicit_header_references
+[implicit_figures]: http://pandoc.org/MANUAL.html#extension-implicit_figures
 [blank_before_blockquote]: http://pandoc.org/README.html#extension-blank_before_blockquote
 [fenced_code_blocks]: http://pandoc.org/README.html#extension-fenced_code_blocks
 [backtick_code_blocks]: http://pandoc.org/README.html#extension-backtick_code_blocks
